@@ -30,5 +30,3 @@ Apesar de não ter iniciado o projeto diretamente num diretório do github, o me
 # Design
 
 Arquivo disponível no  Figma: [https://www.figma.com/file/fVwYX1iZoLJV0F0xzzDYe3pr/Teste-R](https://www.figma.com/file/fVwYX1iZoLJV0F0xzzDYe3pr/Teste-RD "https://www.figma.com/file/fVwYX1iZoLJV0F0xzzDYe3pr/Teste-RD")
-
-[Dependências](https://github.com/viniciusrosa2/eBook/wiki/Depend%C3%AAncias)
